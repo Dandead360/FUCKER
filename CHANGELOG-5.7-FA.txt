@@ -1,0 +1,8 @@
+نسخه ۵.۷ — بازطراحی موتور هایلایت
+
+- حذف wrap کردن متن PDF با spanهای تو در تو؛ این دستکاری می‌توانست مختصات متن PDF.js را در Safari به‌هم بزند.
+- استفاده از CSS Custom Highlight API برای رنگ‌کردن مستقیم Rangeهای متن، بدون تغییر DOM متن PDF.
+- تشخیص لمس واژه با caretRangeFromPoint / caretPositionFromPoint و مقایسه نقطه با Range اصلی.
+- مسیر جایگزین برای مرورگرهای فاقد CSS Highlight API: ساخت مستطیل‌های لمس از getClientRects و مختصات نسبی صفحه.
+- تفکیک رنگ واژه‌های جدید، بلد و نیازمند یادگیری.
+- حفظ ساختار IndexedDB و فایل‌های PDF/CSV کاربر.
